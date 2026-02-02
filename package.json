@@ -1,0 +1,40 @@
+{
+  "name": "capacitor-twilio-video",
+  "version": "1.0.0",
+  "description": "Capacitor 8 plugin wrapping Twilio Video SDK for iOS and Android",
+  "main": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist/",
+    "ios/",
+    "android/",
+    "Package.swift"
+  ],
+  "keywords": [
+    "capacitor",
+    "plugin",
+    "native",
+    "twilio",
+    "video"
+  ],
+  "capacitor": {
+    "ios": {
+      "src": "ios"
+    },
+    "android": {
+      "src": "android"
+    }
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.0.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3"
+  },
+  "license": "MIT"
+}
